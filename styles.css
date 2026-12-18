@@ -1528,7 +1528,7 @@ body.menu-open .mobile-nav {
 
 .assignment-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
 }
 
@@ -1641,6 +1641,20 @@ body.menu-open .mobile-nav {
   letter-spacing: 0.08em;
   text-decoration: none;
   text-transform: uppercase;
+}
+
+.document-card--wide {
+  grid-column: 1 / -1;
+}
+
+.document-card--wide h3 {
+  max-width: none;
+}
+
+.document-card__links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
 }
 
 .document-card__link svg {
@@ -2529,6 +2543,15 @@ body.menu-open .mobile-nav {
 
   .assignment-grid {
     gap: 18px;
+  }
+
+  .document-card--wide {
+    grid-column: auto;
+  }
+
+  .document-card__links {
+    grid-template-columns: 1fr;
+    gap: 14px;
   }
 
   .document-card {
